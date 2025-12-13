@@ -149,7 +149,7 @@ public class L2023111596_11_Test {
      */
     @Test
     public void testAllNegative() {
-        int[] nums = {-1, -2, 3, -4, -5};
+        int[] nums = {-1, -2, -3, -4, -5};
         List<List<Integer>> result = solution.threeSum(nums);
         assertTrue("全负数数组应返回空列表", result.isEmpty());
     }
